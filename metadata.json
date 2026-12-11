@@ -1,0 +1,6 @@
+{
+  "name": "BrightStep English Revision",
+  "description": "Mobile-friendly, privacy-first English entrance exam revision app for Vietnamese Grade 9 students using teacher-approved materials and verified answer keys.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
